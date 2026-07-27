@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# venv (kept outside the repo, but ignore if created inside)
+.venv/
+venv/
+
+# local checkpoints (SqliteSaver dev store)
+*.sqlite
+*.sqlite3
+checkpoints.sqlite
